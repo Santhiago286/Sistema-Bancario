@@ -27,7 +27,7 @@ public class CaixaEletronica {
         System.out.println("Saldo atual: R$ " + saldo);
     }
 
-    public double getSaldo() {
+    public BigDecimal getSaldo() {
         return saldo;
     }
 
