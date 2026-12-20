@@ -1,6 +1,6 @@
 🏦 Sistema Bancário em Java
 
-Simulação de movimentação de conta bancária via terminal, desenvolvida para praticar lógica de programação e os pilares da Programação Orientada a Objetos (POO) em Java.
+Simulação de movimentação de conta bancária via terminal, desenvolvida para praticar lógica de programação, precisão financeira e os pilares da Programação Orientada a Objetos (POO) em Java.
 
 🚀 Funcionalidades
 
@@ -13,6 +13,7 @@ Simulação de movimentação de conta bancária via terminal, desenvolvida para
 🛠️ Tecnologias e Conceitos Utilizados
 
 • Linguagem: Java
+• Manipulação Financeira: BigDecimal (garantindo precisão exata em operações monetárias)
 • Paradigma: Programação Orientada a Objetos (Classes, Objetos e Encapsulamento)
 • Controle de Versão: Git e GitHub
 
@@ -20,4 +21,4 @@ Simulação de movimentação de conta bancária via terminal, desenvolvida para
 
 • Main.java — Ponto de entrada do sistema, controle do menu e interação com o usuário via terminal (Scanner).
 • Usuario.java — Gerenciamento e validação segura da senha de acesso.
-• CaixaEletronica.java — Regras de negócio para operações de saque, depósito e consulta de saldo.
+• CaixaEletronica.java — Regras de negócio para operações de saque, depósito e consulta de saldo utilizando BigDecimal.
