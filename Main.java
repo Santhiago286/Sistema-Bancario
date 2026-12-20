@@ -1,4 +1,5 @@
 import java.util.Scanner;
+import java.math.BigDecimal;
 
 public class Main {
 
@@ -27,11 +28,11 @@ public class Main {
                     ce.versaldo();
                 } else if (opcao == 2) {
                     System.out.println("Depositar: ");
-                    double valorDeposito = scanner.nextDouble();
+                    BigDecimal valorDeposito = scanner.nextBigDecimal();
                     ce.depositar(valorDeposito);
                 } else if (opcao == 3) {
                     System.out.println("Depositar: ");
-                    double valorSaque = scanner.nextDouble();
+                    BigDecimal valorSaque = scanner.nextBigDecimal();
                     ce.saque(valorSaque);
                 } else if (opcao == 4) {
                     System.out.println("Encerrando...");
